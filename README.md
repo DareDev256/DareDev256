@@ -6,12 +6,7 @@
 
 <a href="https://jamesdare.com"><img src="./signature.svg" alt="James Dare — AI Solutions Engineer" width="600" /></a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=DareDev256&color=blueviolet&style=flat-square&label=Profile+Views)
-[![Repos](https://img.shields.io/badge/Public_Repos-34-6C63FF?style=flat-square&logo=github&logoColor=white)](https://github.com/DareDev256?tab=repositories)
-[![Stars](https://img.shields.io/badge/Total_Stars-36-FFD700?style=flat-square&logo=star&logoColor=white)](https://github.com/DareDev256)
-[![Deployments](https://img.shields.io/badge/Live_Deployments-20+-10B981?style=flat-square&logo=vercel&logoColor=white)](https://jamesdare.com)
-[![Commits](https://img.shields.io/badge/Total_Commits-1%2C257+-E8B931?style=flat-square&logo=git&logoColor=white)](https://github.com/DareDev256)
-[![Ecosystem](https://img.shields.io/badge/AI_Ecosystem-24%2F7-FF6B6B?style=flat-square&logo=robot&logoColor=white)](https://passion.jamesdare.com)
+[![Stars](https://img.shields.io/badge/Stars-124-FFD700?style=flat-square&logo=star&logoColor=white)](https://github.com/DareDev256) [![Deployments](https://img.shields.io/badge/Live_Deployments-20+-10B981?style=flat-square&logo=vercel&logoColor=white)](https://jamesdare.com) [![Commits](https://img.shields.io/badge/Commits_2026-3%2C108-E8B931?style=flat-square&logo=git&logoColor=white)](https://github.com/DareDev256)
 
 Directed **350+ music videos** — Chief Keef, Migos, Masicka. Earned a **gold record**. Built and sold **KushdUp Filmsz** to **6ixBuzz** (3M+ followers). Now I architect AI systems that run 24/7 and ship without me.
 
@@ -27,31 +22,20 @@ Directed **350+ music videos** — Chief Keef, Migos, Masicka. Earned a **gold r
 
 | Status | Project | Description |
 |:------:|---------|-------------|
-| 🟢 | **Passion Agent** | Autonomous AI — 92 modules, 109K LOC. Picks work, writes code, opens PRs across 47 repos. 89.9% approval rate |
-| 🟢 | **[PACT Dashboard](https://github.com/DareDev256/passion-dashboard)** *(private)* | Agent command terminal — **auto-select engine** eliminates manual task hunting: scores viewport position, interaction signals (clicks, hovers, dwell), and content adjacency to surface the highest-relevance item automatically with animated focus transitions. Spring-physics **MomentumGauge** SVG needle, hybrid throttle-debounce SSE invalidation, abort-signal-guarded fetches, `useIntersectionObserver` hook. OWASP-hardened, WCAG-accessible. 121 components, 695 tests. Next.js 16 + React 19 |
-| 🟢 | **[fcpxml-mcp-server](https://github.com/DareDev256/fcpxml-mcp-server)** | First MCP server for Final Cut Pro — 53 tools, natural language timeline editing. 20+ stars |
-| 🟢 | **[Passionate Learning Suite](https://github.com/DareDev256/passion-learning-suite)** | 10 deployed AI literacy games — prompt engineering, red teaming, bias detection, hallucination hunting. Each live and playable |
+| 🟢 | **[second-opinion](https://github.com/DareDev256/second-opinion)** | Evidence-grounded AI appointment brief generator for adenomyosis patients. Anthropic Opus 4.7 hackathon submission. [Live →](https://second-opinion-eta.vercel.app) |
+| 🟢 | **Passion OS** *(private)* | Agent + Dashboard + Interactive + Memory MCP + Brain v2 — my personal AI operating system. 92 modules, 109K LOC, 47 repos, 89.9% PR approval, running 24/7 on Mac Mini |
+| 🟢 | **[fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server)** | First MCP server for Final Cut Pro — 53 tools, natural language timeline editing. 90 stars |
+| 🟢 | **[coldopen](https://github.com/DareDev256/coldopen)** | Artist websites as named worlds, not templates. Derives type/colour/motion from the premise and refuses to print a number it cannot source. Two blind judges couldn't pick the generated site — both picked a hand-built one |
+| 🟢 | **[Passionate Learning Suite](https://github.com/DareDev256/passion-learning-suite)** | 6 deployed AI literacy games — prompt engineering, red teaming, bias detection, hallucination hunting. Each live and playable |
 
 <!-- DAILY_STATUS_START -->
-> *Updated by [Passion.EXE](https://github.com/DareDev256/passion-agent) — Apr 5, 2026 at 1:14 PM ET*
+> *Updated by [Passion.EXE](https://github.com/DareDev256/passion-agent) — Jun 2, 2026 at 2:14 PM ET*
 >
-> Today: **33 tasks** across **12 repos** · **+4486/-479 lines** · 94% success rate
-> Latest: feat on passion-learning-suite, tests on music-time-machine, security on rag-system-with-citations
+> Today: **3 tasks** across **0 repos** · **+348/-12 lines** · 100% success rate
+> Latest: fix on nin-wiki-flow
 <!-- DAILY_STATUS_END -->
 
 <!-- SHOWCASE_SECTION_START -->
-> *Last updated by [Passion Agent](https://github.com/DareDev256/passion-agent) — Apr 4, 2026*
-
-**Tonight's build: [TdotsSolutionsz Music Video Portfolio](https://github.com/DareDev256/tdotssolutionsz-portfolio)**
-
-The portfolio now boasts a dynamic, interactive hero section featuring a prominent music video. Visitors are immediately drawn in with smooth animations and a clear call to action, offering a compelling preview of the showcased work.
-
-**Highlights:**
-- Visually striking interactive hero section with featured music video.
-- Smooth animations and transitions for an engaging user experience.
-- Polished README with screenshots and a clear explanation of the new feature.
-
-`+1/-1 lines`
 <!-- SHOWCASE_SECTION_END -->
 
 ---
@@ -60,39 +44,49 @@ The portfolio now boasts a dynamic, interactive hero section featuring a promine
 
 <table>
 <tr>
-<td width="33%">
+<td width="25%">
 
-### [fcpxml-mcp-server](https://github.com/DareDev256/fcpxml-mcp-server)
-![Stars](https://img.shields.io/github/stars/DareDev256/fcpxml-mcp-server?style=flat-square&color=yellow)
+### [coldopen](https://github.com/DareDev256/coldopen)
+![Stars](https://img.shields.io/github/stars/DareDev256/coldopen?style=flat-square&color=yellow)
+
+**Artist websites as named worlds.** Extracts the premise, derives type/colour/motion from it, and cannot print a number without the URL it was read from. Judged blind against four hand-built sites — neither judge picked the generated one.
+
+`TypeScript` `Zero-build` `Provenance`
+
+</td>
+<td width="25%">
+
+### [fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server)
+![Stars](https://img.shields.io/github/stars/DareDev256/fcp-mcp-server?style=flat-square&color=yellow)
 
 **First MCP server for Final Cut Pro.** 53 tools — timeline analysis, health checks, non-destructive editing via natural language.
 
 `Python` `MCP SDK` `FCPXML`
 
 </td>
-<td width="33%">
+<td width="25%">
 
-### Passion Agent *(private)*
+### Passion OS *(private)*
 
-**My autonomous brain** — 92 modules, 109K LOC. Selects tasks, writes code, opens PRs. 89.9% approval across 1,257+ commits.
+**My personal AI operating system** — four modules wired into one brain. **Agent**: 92 modules, 109K LOC, 1,400+ commits, 89.9% PR approval across 47 repos. **Dashboard**: live ops view, 121 components, 695 tests. **Interactive**: webcam-driven spatial-gesture OS. **Memory MCP**: cross-session brain with somatic markers. Brain v2 adds salience routing + amygdala feedback + cerebellum pattern learner. Runs 24/7 on the Mac Mini.
 
-`Node.js` `Claude Code SDK` `MCP`
+`Node.js` `Next.js 16` `Claude Code SDK` `MCP` `MediaPipe`
 
 </td>
-<td width="33%">
+<td width="25%">
 
-### PACT Dashboard *(private)*
+### [second-opinion](https://github.com/DareDev256/second-opinion) [![Live](https://img.shields.io/badge/Live-Try_It-10B981?style=flat-square)](https://second-opinion-eta.vercel.app)
 
-**Agent command terminal** — auto-select engine eliminates manual navigation: scores viewport position, interaction signals, and content adjacency to auto-focus the most relevant task with animated transitions. Spring-physics MomentumGauge needle, hybrid throttle-debounce SSE invalidation, abort-guarded fetches. OWASP-hardened, WCAG-accessible. 121 components, 695 tests.
+**Anthropic Opus 4.7 hackathon submission.** Evidence-grounded AI appointment brief generator for adenomyosis patients. Built for my fiancée. Claude-grounded, citation-tracked, real-world use.
 
-`Next.js 16` `React 19` `TanStack Query`
+`TypeScript` `Claude API` `Healthcare AI`
 
 </td>
 </tr>
 <tr>
 <td width="33%">
 
-### [UIVPG](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator) [![Live](https://img.shields.io/badge/Live-Try_It-10B981?style=flat-square)](https://ultimate-image-prompt-generator.vercel.app)
+### [UIVPG](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator) [![Live](https://img.shields.io/badge/Live-Try_It-10B981?style=flat-square)](https://prompts.tdotssolutionsz.com)
 ![Stars](https://img.shields.io/github/stars/DareDev256/Ultimate-Image-Video-Prompt-Generator?style=flat-square&color=yellow)
 
 **Prompt engineering workbench** — structured builder for 5 AI models: Nano Banana, Veo3, DALL-E, Kling, Sora.
@@ -112,11 +106,12 @@ The portfolio now boasts a dynamic, interactive hero section featuring a promine
 </td>
 <td width="33%">
 
-### [passion-memory-server](https://github.com/DareDev256/passion-memory-server)
+### [music-time-machine](https://github.com/DareDev256/music-time-machine)
+![Stars](https://img.shields.io/github/stars/DareDev256/music-time-machine?style=flat-square&color=yellow)
 
-**Persistent AI brain** — MCP server for cross-session memory, project state, session handoff. Powers the entire Passion ecosystem.
+**Music intelligence dashboard** — track any song across Spotify, YouTube, Billboard. The bridge between my music-video years and the AI ecosystem.
 
-`Node.js` `SQLite` `MCP SDK`
+`TypeScript` `Music APIs` `Next.js`
 
 </td>
 </tr>
@@ -132,8 +127,8 @@ The portfolio now boasts a dynamic, interactive hero section featuring a promine
 |-------------|-------|
 | Ship AI products end-to-end | MCP servers, RAG pipelines, autonomous agents, LLM eval — in production, not slides |
 | Creative→technical leadership | 350+ music videos directed → now directing AI systems at the same pace |
-| Full-stack velocity | 34 repos, 20+ live deployments, 190 releases in 21 days — solo |
-| Developer empathy | 20+ stars on first MCP server, 10 deployed learning games, 1,400+ tests across ecosystem |
+| Full-stack velocity | 35 public repos, 20+ live deployments, 770 commits in 2026 alone — solo |
+| Developer empathy | 90 stars on first MCP server, 10 deployed learning games, 1,400+ tests across ecosystem |
 
 ---
 
@@ -160,6 +155,7 @@ Developer Tooling     ███████████████░░░░�
 | **Fail at the boundary** | Validate inputs at entry, not deep in business logic. One guard, not scattered checks |
 | **Ship the feedback loop** | 89.9% approval rate as a live metric. CHANGELOG on every commit. Discord on every PR |
 | **MCP-native architecture** | Every AI tool boundary speaks MCP — memory, timeline editing, monitoring. Protocol-first, not API-first |
+| **Viewport-aware scoring** | Signal Pulse auto-selects panels via deterministic scoring (scroll position × interaction signals × content adjacency). Rules layer is pure functions — testable, no hidden state |
 
 </details>
 
@@ -169,22 +165,11 @@ Developer Tooling     ███████████████░░░░�
 
 | Claim | Receipt |
 |-------|---------|
-| "I build MCP servers" | [fcpxml-mcp-server](https://github.com/DareDev256/fcpxml-mcp-server) — **first** MCP server for Final Cut Pro. 20+ stars. Plus [passion-memory-server](https://github.com/DareDev256/passion-memory-server) — persistent AI brain across sessions |
+| "I build MCP servers" | [fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server) — **first** MCP server for Final Cut Pro. 90 stars. Plus a private memory MCP powering my agent ecosystem across sessions |
 | "I ship fast" | 190 releases in 21 days. 10 games designed, built, deployed. Each one live right now |
 | "My AI agent is real" | 1,257+ commits across 47 repos. 60 cycles/day. No demo — just merged PRs |
-| "I build for clients" | 5 artist sites in production — Swagger Rite (Sony Music), Casper TNG, WhyG, Seanpane, Shortiie Raw |
-| "I care about quality" | 1,400+ tests across the ecosystem. 695 in one repo alone (unit + integration). OWASP Top 10 security audit, input sanitization at every boundary |
-
----
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DareDev256&theme=tokyonight&no-frame=true&column=6&margin-w=10&margin-h=10" alt="GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DareDev256&theme=tokyonight" alt="GitHub Stats" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DareDev256&theme=tokyonight&utcOffset=-5" alt="Commit Activity" height="165" />
-</p>
+| "I build for clients" | 8 artist sites in production, 6 on their own domains — [KMoney](https://officialkmoney.com), [100BandPlan](https://100bandplan.com), [SAVV4X](https://savv4x.com), [Syren Effect](https://syreneffect.com), [Street Bud](https://officialstreetbud.com), [Shortiie Raw](https://shortiieraw.com), plus Seanpane and WhyG35. Each one a named world, not a template |
+| "I care about quality" | 1,400+ tests across the ecosystem. 695 in one repo alone (unit + integration). OWASP Top 10 security audit, input sanitization at every boundary, prototype pollution–safe validation |
 
 ---
 
@@ -206,12 +191,12 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
   ├── Career Engine ─── 6+ job APIs, auto-apply pipeline
   └── Memory System ─── somatic markers, narrative identity
         ▼
-  PACT Dashboard ─── Agent command terminal, auto-select engine (viewport-aware scoring + interaction signals → auto-focuses relevant tasks with animated transitions), spring-physics MomentumGauge, useSSE streaming, 121 components, 695 tests, OWASP-hardened, WCAG-accessible
+  PACT Dashboard ─── System Matrix · Signal Pulse panel (recency-weighted auto-select via SelectionEngine API) · Threat Level · Session Clock · tier-visual feedback · MomentumGauge · useSSE streaming · 121 components, 695 tests
         ▼
   Passion Memory MCP ─── Shared brain across all sessions
 ```
 
-**What makes this different:** Memory persists across sessions via [Passion Memory MCP](https://github.com/DareDev256/passion-memory-server). LLM routing by task type. Subprocess isolation per task. PR approval feedback shifts future prioritization. Zero human intervention from cycle start to merged PR.
+**What makes this different:** Memory persists across sessions via a private memory MCP. LLM routing by task type. Subprocess isolation per task. PR approval feedback shifts future prioritization. Zero human intervention from cycle start to merged PR.
 
 </details>
 
@@ -222,18 +207,18 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
 
 | Project | What It Does | Stack |
 |---------|-------------|-------|
-| [fcpxml-mcp-server](https://github.com/DareDev256/fcpxml-mcp-server) ⭐20+ | First MCP server for Final Cut Pro XML — natural language video editing | Python, MCP SDK |
-| Passion Agent *(private)* | Autonomous AI system — 24/7 brain cycles, 47 repos, 3 LLM backends | Node.js, Claude SDK |
-| PACT Dashboard *(private)* | Agent command terminal — auto-select engine eliminates manual task hunting by scoring viewport context, interaction signals, and content adjacency to auto-focus the right task with animated transitions. Spring-physics MomentumGauge, `useSSE` streaming, OWASP-hardened, WCAG-accessible. 121 components, 695 tests | Next.js 16, React 19 |
+| [fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server) ⭐90 | First MCP server for Final Cut Pro XML — natural language video editing | Python, MCP SDK |
+| Passion OS *(private)* | Agent + Dashboard + Interactive + Memory MCP + Brain v2 — 92 modules, 109K LOC, 47 repos, 89.9% PR approval, 24/7 on Mac Mini | Node.js, Next.js 16, Claude SDK, MCP |
 | Viral Clone *(private)* | AI content pipeline — TikTok → original short-form via 4 AI services | TypeScript, grammY |
+| [second-opinion](https://github.com/DareDev256/second-opinion) | Anthropic Opus 4.7 hackathon submission — adenomyosis appointment brief generator — [**Live**](https://second-opinion-eta.vercel.app) | TypeScript, Claude API |
 | [passion-site](https://github.com/DareDev256/passion-site) | Live agent presence — [**Live**](https://passion.jamesdare.com) | HTML, CSS, JS |
-| [UIVPG](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator) | Structured prompt builder — [**Live**](https://ultimate-image-prompt-generator.vercel.app) | TypeScript |
+| [passion-framework](https://github.com/DareDev256/passion-framework) | Full autonomous AI agent framework — 92 modules, OSS scaffold | JavaScript |
+| [UIVPG](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator) ⭐7 | Structured prompt builder for 5 AI image/video models — [**Live**](https://prompts.tdotssolutionsz.com) | TypeScript |
 | [rag-system-with-citations](https://github.com/DareDev256/rag-system-with-citations) | Document retrieval with source attribution | Python, FAISS |
 | [llm-evaluation-harness](https://github.com/DareDev256/llm-evaluation-harness) | Rule-based + semantic + LLM-as-judge scoring | Python |
 | [contract-translator](https://github.com/DareDev256/contract-translator) | Legal → plain English — [**Live**](https://contract-translator.vercel.app) | TypeScript, GPT-4 |
 | [vector-vs-keyword-search](https://github.com/DareDev256/vector-vs-keyword-search) | Semantic vs BM25 comparison | Python |
-| [passion-memory-server](https://github.com/DareDev256/passion-memory-server) | Persistent MCP brain — shared memory across all sessions | Node.js, SQLite, MCP |
-| [DareDev256](https://github.com/DareDev256/DareDev256) | This profile README — auto-updated by Passion Agent | Markdown, SVG |
+| [DareDev256](https://github.com/DareDev256/DareDev256) | This profile README | Markdown, SVG |
 
 ### Passionate Learning Suite
 
@@ -245,10 +230,6 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
 | [hallucination-hunter](https://github.com/DareDev256/hallucination-hunter) | Spot AI hallucinations — [**Live**](https://hallucination-hunter.vercel.app) |
 | [prompt-craft](https://github.com/DareDev256/prompt-craft) | Prompt engineering challenges — [**Live**](https://prompt-craft-jet.vercel.app) |
 | [tool-match](https://github.com/DareDev256/tool-match) | Match intents to AI tools — [**Live**](https://tool-match-sable.vercel.app) |
-| [api-architect](https://github.com/DareDev256/api-architect) | REST API design challenges — [**Live**](https://api-architect-gamma.vercel.app) |
-| [netrunner](https://github.com/DareDev256/netrunner) | Networking fundamentals — [**Live**](https://netrunner-gilt.vercel.app) |
-| [cybershield](https://github.com/DareDev256/cybershield) | Cybersecurity essentials — [**Live**](https://cybershield.vercel.app) |
-| [circuit-prophet](https://github.com/DareDev256/circuit-prophet) | Electrical & hardware basics — [**Live**](https://circuit-prophet.vercel.app) |
 
 ### Interactive Web & Games
 
@@ -256,8 +237,13 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
 |---------|-------------|
 | [vibe-coder](https://github.com/DareDev256/vibe-coder) | Vampire Survivors-style idle game — [**Live**](https://daredev256.github.io/vibe-coder/) |
 | [tdotssolutionsz-portfolio](https://github.com/DareDev256/tdotssolutionsz-portfolio) | Synthwave 3D portfolio — [**Live**](https://tdotssolutionsz.com) |
-| [pulsemap](https://github.com/DareDev256/pulsemap) | Disease surveillance dashboard — [**Live**](https://pulsemap-three.vercel.app) |
-| [music-time-machine](https://github.com/DareDev256/music-time-machine) | Music intelligence dashboard |
+| [pulsemap](https://github.com/DareDev256/pulsemap) ⭐2 | Disease surveillance dashboard — [**Live**](https://pulsemap-three.vercel.app) |
+| [music-time-machine](https://github.com/DareDev256/music-time-machine) ⭐2 | Music intelligence dashboard |
+| [toronto-parking-viz](https://github.com/DareDev256/toronto-parking-viz) | Interactive 3D timelapse of Toronto parking tickets — [**Live**](https://toronto-parking-viz.vercel.app) — deck.gl + Mapbox |
+| [hand-playground](https://github.com/DareDev256/hand-playground) | Hand-tracking interaction lab — 7 spatial-UI gesture exercises with MediaPipe |
+| [whats-poppin](https://github.com/DareDev256/whats-poppin) | Bubble pop game with cultural sauce — [**Live**](https://passion-pop.vercel.app) |
+| [lockedin](https://github.com/DareDev256/lockedin) | One-tap connection card — Follow All / Connect / DM / Book — [**Live**](https://tapin-bay.vercel.app) |
+| [tapin-native](https://github.com/DareDev256/tapin-native) | Expo iOS deep-link feasibility spike |
 | [memory-master-mvp](https://github.com/DareDev256/memory-master-mvp) | AI spaced repetition with 45 tests |
 | [buildright](https://github.com/DareDev256/buildright) | Duolingo-style mobile learning |
 
@@ -265,25 +251,29 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
 
 | Project | Live |
 |---------|------|
-| [swagger-rite-website](https://github.com/DareDev256/swagger-rite-website) | [swagger-rite-website.vercel.app](https://swagger-rite-website.vercel.app) |
-| [seanpane-website](https://github.com/DareDev256/seanpane-website) | [seanpane-website.vercel.app](https://seanpane-website.vercel.app) |
-| [whyg35-website](https://github.com/DareDev256/whyg35-website) | [whyg35-website.vercel.app](https://whyg35-website.vercel.app) |
-| [shortiie-raw-website](https://github.com/DareDev256/shortiie-raw-website) | [shortiie-raw-website.vercel.app](https://shortiie-raw-website.vercel.app) |
-| [Website](https://github.com/DareDev256/Website) | [jamesdare.com](https://jamesdare.com) |
-| casper-tng-website *(private)* | [casper-tng-website.vercel.app](https://casper-tng-website.vercel.app) |
+| [syreneffect-site](https://github.com/DareDev256/syreneffect-site) | The Syren Effect — Twitch streamer + content creator site — [**Live**](https://syreneffect-site.vercel.app) |
+| [shopbayhq-site](https://github.com/DareDev256/shopbayhq-site) | ShopBayHQ marketing site — [**Live**](https://shopbayhq-site.vercel.app) |
+| swagger-rite-website *(private)* | Swagger Rite (Sony Music) — [**Live**](https://swagger-rite-website.vercel.app) |
+| seanpane-website *(private)* | Seanpane artist site — [**Live**](https://seanpane-website.vercel.app) |
+| whyg35-website *(private)* | WhyG35 artist site — [**Live**](https://whyg35-website.vercel.app) |
+| shortiie-raw-website *(private)* | Shortiie Raw artist site — [**Live**](https://shortiieraw.com) · generated by [coldopen](https://github.com/DareDev256/coldopen) |
+| casper-tng-website *(private)* | Casper TNG — [**Live**](https://casper-tng-website.vercel.app) |
+| savv4x-website *(private)* | Savv4x — [**Live**](https://savv4x-website.vercel.app) |
+| musthavefrenchies-site *(private)* | MustHaveFrenchies — [**Live**](https://musthavefrenchies-site.vercel.app) |
+| portfolio-os *(private)* | Cyberpunk desktop OS — source for [**jamesdare.com**](https://jamesdare.com) |
 
 </details>
 
 <details>
 <summary><strong>Hard Problems I've Solved</strong></summary>
 
-> **16 war stories** — each one a real bug, not a tutorial exercise.
+> **17 war stories** — each one a real bug, not a tutorial exercise.
 >
 > **Parsing & Data:** Zero-denominator FCPXML · Silent marker loss · Enum aliasing flake
 > **Performance:** Per-frame memory allocation · Wheel-driven parallax · Spring-physics gauge needle
-> **Architecture:** Context window management · SSE data layer extraction · Duplicated observer cleanup · Async hook cleanup
+> **Architecture:** Context window management · SSE data layer extraction · Duplicated observer cleanup · Async hook cleanup · Link-generation consolidation
 > **Security:** Iframe sandbox · Envelope sanitization at API boundaries
-> **UX Engineering:** Intelligent auto-selection engine · Cinematic hero orchestration · SSE invalidation starvation
+> **UX Engineering:** Signal Pulse auto-selection engine (user-togglable) · AutoSelect dropdown pre-selection · Cinematic hero orchestration · SSE invalidation starvation
 > **Testing:** Comprehensive `auto_at_intervals` coverage
 
 **Zero-denominator crashes in FCPXML time parsing** — Final Cut Pro XML uses rational time notation (`1001/30000s`). Malformed files sent `0/0` framedurations causing crashes. Traced every division operation, added guards at the parsing boundary. 5 fixes, 7 new tests, 618 passing.
@@ -294,9 +284,9 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
 
 **Iframe sandbox security** — PACT Dashboard embeds external services. Every iframe gets `sandbox="allow-scripts"` only — no `allow-same-origin`, no `allow-top-navigation`. HTTPS-only allowlisted origins per OWASP A05:2021.
 
-**Envelope sanitization at API boundaries** — YouTube API responses hit per-field sanitizers directly — any malformed envelope (missing `items`, oversized payloads, wrong types) bypassed validation entirely. Built a structural pre-validator: schema shape check before field-level processing. Extended the same principle to the ContactForm: message field now runs through XSS sanitization (strips `<script>`, event handlers, encoded payloads) before touching any handler — mitigates CWE-79 injection via user-submitted content. Catches CWE-20 (improper input validation), CWE-400 (uncontrolled resource consumption), CWE-754 (improper unusual condition checks). 23 new tests, full suite green.
+**Envelope sanitization at API boundaries** — YouTube API responses hit per-field sanitizers directly — malformed envelopes (missing `items`, oversized payloads, wrong types) bypassed validation. Built a structural pre-validator: schema shape check before field-level processing. Applied the same pattern to ContactForm with XSS sanitization (strips `<script>`, event handlers, encoded payloads). Catches CWE-20, CWE-79, CWE-400, CWE-754. 23 new tests, full suite green.
 
-**Intelligent auto-selection engine** — Dashboard had competing embeds loading simultaneously — bandwidth waste, zero contextual relevance, and users manually hunting for the right task. Built a viewport-aware scoring engine: combines scroll position, user interaction signals (clicks, hovers, dwell time), and content adjacency to rank and surface the single most relevant item in real time with animated focus transitions. Refactored the rules layer (`computeEntryTiming`, `freezeActivityMap`, `maxSeverity`) so scoring is deterministic and testable. Added `aria-live` regions and focus-management so screen readers announce the active selection. Integration tests verify data-source interaction and UI rendering under edge cases (empty data, rapid state updates, concurrent score recalculations). Result: guided data exploration — the dashboard auto-focuses on what matters without user intervention. 323 auto-select + 381 rotation + integration tests green.
+**Intelligent auto-selection engine (Signal Pulse)** — Dashboard had competing embeds loading simultaneously — bandwidth waste and users manually hunting for the right intel readout. Built a viewport-aware scoring engine for the Signal Pulse panel: combines scroll position, interaction signals (clicks, hovers, dwell time), content adjacency, and **recency weighting** (recent high-signal data scores higher) to surface the most pertinent up-to-date intelligence readout with animated focus transitions. Rules layer (`computeEntryTiming`, `freezeActivityMap`, `maxSeverity`) is deterministic and testable. Tier-visual feedback via `getTierVisuals` translates combo tiers into distinct retro-arcade visual styles (colors, glow intensities, label treatments) — the UI communicates scoring state visually without extra text. `aria-live` regions announce the active selection for screen readers. User-facing **Auto-Select toggle** exposes this via a `useAutoSelect` hook — manages enabled state, syncs preference to localStorage, and gates the scoring pipeline so manual browsing bypasses curation entirely. Panel data updates dynamically when toggled: enabled → curated subset with animated transitions, disabled → full panel list with preserved scroll position. Full `SelectionEngine` API is JSDoc-documented — every public method, parameter, return type, and side effect has inline documentation enabling IDE autocompletion and contributor onboarding. 323 auto-select + 381 rotation + integration tests green.
 
 **Cinematic hero orchestration** — The Royalty Protocol hero needed dynamic background video, scroll-triggered element reveals, and layered typography — all without fighting IntelDossier's real-time threat data. Solved with a staggered reveal choreography: video loads lazily with poster fallback, scroll-driven `IntersectionObserver` triggers per-section fade/translate sequences, and IntelDossier mounts only after the hero viewport exit. Zero layout shift, no competing paint cycles.
 
@@ -311,6 +301,8 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
 **Silent marker loss from duplicate clip names** — `auto_at_intervals` placed markers by clip name, but duplicate names in the same timeline caused later markers to silently overwrite earlier ones — data loss with no error. Root cause: name-only lookup isn't unique when editors reuse clip names. Fixed by keying on `(clip_name, clip_index)` tuples, making every marker placement positionally unambiguous. Zero regressions, full marker coverage on timelines with 50+ duplicate names.
 
 **Enum aliasing flake in test suite** — `tests/test_models.py` intermittently failed because `MarkerType.INCOMPLETE` and `MarkerType.TODO` resolved to the same underlying value. Python enums alias duplicate values to the first-defined member, so `MarkerType(1)` always returned `TODO` regardless of which was asserted. The test expected `INCOMPLETE` by name but got `TODO` by identity. Fixed by asserting on `.value` instead of enum identity — correct behavior, stable test.
+
+**Scattered project link generation across components** — Multiple PACT components independently constructed project URLs — repo links, deployment URLs, badge hrefs — each with slightly different slug normalization and fallback logic. URL format bugs surfaced inconsistently depending on which component rendered first. Extracted a `buildProjectLink` utility as a single source of truth: takes a project identifier and link type, applies consistent slug normalization, and returns the correct URL with proper encoding. Eliminated 3 divergent URL-construction patterns and caught 2 latent encoding bugs (spaces in project names, special characters in deployment subdomains) that only manifested in edge-case projects.
 
 **Spring-physics gauge needle in SVG** — The MomentumGauge needed a needle that felt physical, not tweened. CSS transitions gave a dead, linear sweep — wrong for a metric that represents live agent momentum. Implemented a spring-based animation loop: each frame applies `acceleration = stiffness × (target - current) - damping × velocity`, integrated via `requestAnimationFrame`. The needle overshoots on rapid value changes and settles naturally, giving immediate visual feedback on momentum shifts. All state lives in refs (not React state) to avoid re-render thrash — the SVG `transform` attribute updates directly. Tuned `stiffness: 0.08`, `damping: 0.7` for a responsive-but-not-jittery feel.
 
@@ -340,34 +332,50 @@ Passion Agent (24/7 Mac Mini) ─── 92 modules, 109K LOC
 
 ### How It Works
 
-Zero dependencies — no build step, no `package.json`, no CI. GitHub renders `README.md` as the profile page at `github.com/DareDev256`. Badge services inject dynamic images at render time. [Passion Agent](https://passion.jamesdare.com) writes to two marker-delimited zones (daily status + showcase) on automated 30-minute brain cycles — everything outside markers requires human review.
+Zero dependencies — no build step, no `package.json`, no runtime. [CI pipeline](/.github/workflows/validate-readme.yml) runs 7 validation checks on every push/PR to `main` (triggers only when `README.md`, `CHANGELOG.md`, `CLAUDE.md`, or `signature.svg` change). Each step includes inline remediation comments explaining how to fix failures:
+
+1. **Line count** — README must stay under 500 total lines
+2. **Marker presence** — all 4 auto-update markers (`DAILY_STATUS_START/END`, `SHOWCASE_SECTION_START/END`) must exist
+3. **Zone ordering** — each `START` marker must appear before its corresponding `END`
+4. **Version chain** — first `[x.y.z]` heading in `CHANGELOG.md` must match version in `CLAUDE.md`
+5. **SVG presence** — `signature.svg` must exist in repo root
+6. **SVG security** — blocks `<script>`, `<foreignObject>`, inline event handlers (`on*=`), non-fragment `url()`, `@import`, `@font-face`, and external `xlink:href` — enforces CWE-79/CWE-918 constraints documented in `signature.svg`
+7. **Secret scanning** — word-bounded ERE regex (`\bsk-…{20+}`, `\bghp_…{36+}`, `\bAKIA…{16+}`, `\bBearer …{20+}`) with ERE-mode doc-line exclusion (backtick-delimited patterns require both opening and closing backticks to skip scanning); now also scans `signature.svg`
+
+GitHub renders `README.md` as the profile page at `github.com/DareDev256`. Dynamic badges are fetched from third-party APIs at render time (Shields.io, komarev, GitHub stats cards). [Passion Agent](https://passion.jamesdare.com) writes to two marker-delimited zones (daily status + showcase) on automated 30-minute brain cycles — everything outside markers requires human review.
 
 ### Replicate This Profile
 
-1. Create a repo matching your GitHub username ([docs](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme))
-2. Find-replace `DareDev256` with your username across all badge URLs and GitHub links (~25 instances)
-3. Edit `signature.svg` — swap hex colors (`#6C63FF` primary, `#A78BFA` secondary, `#818CF8` tertiary), rewrite the four `<text class="sub">` subtitles, update `<text class="tag">` stats. Emblem center is at `(130, 115)` — all coordinates reference this origin. Update the `prefers-color-scheme: light` media query fills if your theme needs different light-mode colors
-4. Push to `main` — GitHub renders within seconds
-5. Verify at `github.com/<your-username>` — preview locally with `grip README.md` or any GFM-compatible renderer
+**Prerequisites:** A GitHub account and a GFM-compatible Markdown previewer (`grip`, VS Code, or push-to-branch).
 
-**Five files, no extras:**
+1. Create a repo matching your GitHub username exactly ([GitHub docs](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)) — the repo name **must** be identical to your username (case-sensitive)
+2. Find-replace `DareDev256` with your username across all badge URLs and GitHub links (~25 instances in `README.md`)
+3. Edit `signature.svg` — swap hex colors (`#6C63FF` primary, `#A78BFA` secondary, `#818CF8` tertiary), rewrite the four `<text class="sub">` subtitles, update `<text class="tag">` stats. Emblem center is at `(130, 115)` — all coordinates reference this origin. Update the `prefers-color-scheme: light` media query fills if your theme needs different light-mode colors
+4. Copy `.github/workflows/validate-readme.yml` — CI triggers on push/PR to `main` when `README.md`, `CHANGELOG.md`, `CLAUDE.md`, or `signature.svg` change. Adjust the version-chain grep if your version lives somewhere other than `CLAUDE.md`
+5. Push to `main` — GitHub renders within seconds
+6. Verify at `github.com/<your-username>` — preview locally with `grip README.md` or push to a feature branch and check `github.com/<your-username>/<your-username>/blob/<branch>/README.md`
+
+**Six files, no extras:**
 
 | File | Editable By | Size | Purpose |
 |------|:-----------:|-----:|---------|
-| `README.md` | Human + Agent | ~35KB | The profile page — GitHub renders this on every visit |
+| `README.md` | Human + Agent | ~42KB | The profile page — GitHub renders this on every visit |
 | `signature.svg` | Human only | ~16KB | Hero emblem — CSS-only animations, 800×250, `prefers-color-scheme` aware, zero JS |
 | `CLAUDE.md` | Human only | ~3KB | Agent directives — size caps, auto-update zone rules, asset contracts |
-| `FOR_DARE.md` | Human only | ~54KB | Internal docs — design language, metrics sync map, troubleshooting |
-| `CHANGELOG.md` | Human + Agent | ~59KB | Version history — [Keep a Changelog](https://keepachangelog.com) format |
+| `FOR_DARE.md` | Human only | ~62KB | Internal docs — design language, metrics sync map, troubleshooting |
+| `CHANGELOG.md` | Human + Agent | ~75KB | Version history — [Keep a Changelog](https://keepachangelog.com) format |
+| `.github/workflows/validate-readme.yml` | Human only | ~7KB | CI — line count, markers, version chain, SVG security, secret scan on push/PR. Each step includes inline remediation docs |
 
 ### External Services (render-time, no auth required)
 
-| Service | Purpose | Impact if Down | Health |
-|---------|---------|:--------------:|--------|
-| [Shields.io](https://shields.io) | All badges (~25 instances) | **High** — most visual elements break | [status](https://status.shields.io) |
-| [Profile Summary Cards](https://github-profile-summary-cards.vercel.app) | Stats & commit activity | Medium — stats section blank | [test](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DareDev256&theme=tokyonight) |
-| [Profile Trophy](https://github-profile-trophy.vercel.app) | Achievement shelf | Low — cosmetic only | [test](https://github-profile-trophy.vercel.app/?username=DareDev256&theme=tokyonight&no-frame=true&column=1) |
-| [komarev.com](https://komarev.com/ghpvc/) | View counter | Low — single badge | [test](https://komarev.com/ghpvc/?username=DareDev256) |
+| Service | Purpose | Cache TTL | Impact if Down | Health |
+|---------|---------|:---------:|:--------------:|--------|
+| [Shields.io](https://shields.io) | All badges (~25 instances) | ~5 min | **High** — most visual elements break | [status](https://status.shields.io) |
+| [Profile Summary Cards](https://github-profile-summary-cards.vercel.app) | Stats & commit activity | ~6 hrs | Medium — stats section blank | [test](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DareDev256&theme=tokyonight) |
+| [Profile Trophy](https://github-profile-trophy.vercel.app) | Achievement shelf | ~6 hrs | Low — cosmetic only | [test](https://github-profile-trophy.vercel.app/?username=DareDev256&theme=tokyonight&no-frame=true&column=1) |
+| [komarev.com](https://komarev.com/ghpvc/) | View counter | None | Low — single badge | [test](https://komarev.com/ghpvc/?username=DareDev256) |
+
+> **Stale badges?** GitHub's [camo proxy](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls) adds its own ~2 hour image cache on top of service TTLs. Hard-refresh or append `&cacheBust=1` to badge URLs to force re-fetch during development.
 
 ### Auto-Update API
 
@@ -377,15 +385,24 @@ Two HTML comment-delimited zones are machine-writable by [Passion Agent](https:/
 
 | Zone | Markers | Frequency | Format |
 |------|---------|-----------|--------|
-| Daily Status | `DAILY_STATUS_START` / `END` | ~Daily | `Today: **N tasks** across **N repos** · **+N/-N lines** · N% success rate` |
-| Showcase | `SHOWCASE_SECTION_START` / `END` | After notable builds | `Tonight's build: [repo](url)` + summary + 3 highlights + diff stats |
+| Daily Status | `<!-- DAILY_STATUS_START -->` / `<!-- DAILY_STATUS_END -->` | ~Daily | `Today: **N tasks** across **N repos** · **+N/-N lines** · N% success rate` |
+| Showcase | `<!-- SHOWCASE_SECTION_START -->` / `<!-- SHOWCASE_SECTION_END -->` | After notable builds | `Tonight's build: [repo](url)` + summary + highlights + diff stats |
 
-> **Integration:** Poll the raw endpoint and parse between markers for machine-readable status. No auth required. Propagates within seconds of push.
+> **Integration:** Poll the raw endpoint and parse between markers for machine-readable status. No auth required. Propagates within seconds of push. Writes are idempotent — content between markers is fully replaced each cycle.
 >
 > ```bash
-> # Extract daily status
+> # Extract daily status (raw Markdown between markers)
 > curl -s https://raw.githubusercontent.com/DareDev256/DareDev256/main/README.md \
 >   | sed -n '/DAILY_STATUS_START/,/DAILY_STATUS_END/p'
+>
+> # Extract latest showcase
+> curl -s https://raw.githubusercontent.com/DareDev256/DareDev256/main/README.md \
+>   | sed -n '/SHOWCASE_SECTION_START/,/SHOWCASE_SECTION_END/p'
+>
+> # Parse task count and success rate from daily status
+> curl -s https://raw.githubusercontent.com/DareDev256/DareDev256/main/README.md \
+>   | sed -n '/DAILY_STATUS_START/,/DAILY_STATUS_END/p' \
+>   | grep -oP '\*\*\K[0-9]+ tasks|[0-9]+% success'
 > ```
 
 ### Security Model
@@ -395,9 +412,24 @@ Two HTML comment-delimited zones are machine-writable by [Passion Agent](https:/
 | `signature.svg` | No `<script>`, `<foreignObject>`, `on*`, `url()`, `@import`, external refs. `role="img"` + `<title>`/`<desc>` enforce non-interactive semantics | [CWE-79](https://cwe.mitre.org/data/definitions/79.html) (XSS), [CWE-918](https://cwe.mitre.org/data/definitions/918.html) (SSRF) |
 | Auto-update zones | Marker-delimited write boundaries — agent can only overwrite content between `START/END` comment pairs. All other content requires human review | [CWE-94](https://cwe.mitre.org/data/definitions/94.html) (code injection) |
 | External badges | `<img>` tags only — no `<iframe>`, `<object>`, or embedded scripts. GitHub's camo proxy strips cookies and tracking headers | [CWE-829](https://cwe.mitre.org/data/definitions/829.html) (untrusted inclusion) |
+| CI validation | GitHub Actions runs [7 checks](#how-it-works) on every push/PR — structural integrity (line count, markers, version chain, SVG presence), SVG security enforcement (blocks XSS vectors), and word-bounded ERE secret scanning with backtick-delimited doc-line exclusion | [CWE-79](https://cwe.mitre.org/data/definitions/79.html), [CWE-798](https://cwe.mitre.org/data/definitions/798.html), [CWE-918](https://cwe.mitre.org/data/definitions/918.html), structural drift |
 | Accessibility | `signature.svg` carries `role="img"`, `aria-label`, `<title>`, and `<desc>` — screen readers announce the emblem as a single labeled image. All badge `<img>` tags include `alt` text | [WCAG 1.1.1](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html) (non-text content) |
 
-Full design language, metrics sync map, and update playbooks in [`FOR_DARE.md`](./FOR_DARE.md).
+### Commit Conventions
+
+All commits follow [Conventional Commits](https://www.conventionalcommits.org/) with a tight prefix vocabulary:
+
+| Prefix | When | Version Bump |
+|--------|------|:------------:|
+| `docs:` | README content, CHANGELOG, FOR_DARE.md, inline comments | Patch |
+| `fix:` | Broken badges, stale metrics, rendering bugs | Patch |
+| `feat:` | New visible sections, new project entries, structural additions | Minor |
+| `refactor:` | Section rewrites, layout changes that don't add features | Minor |
+| `chore:` | Tooling, git config, non-content maintenance | None |
+
+**Version chain:** Every version bump touches exactly 3 files — `CHANGELOG.md` (new heading), `CLAUDE.md` (version field), and the commit message. If any of the three disagree, the chain is broken. See FOR_DARE.md [Pre-Push Quick Check](#pre-push-quick-check-5-item-fast-path).
+
+Full design language, metrics sync map, and update playbooks in [`FOR_DARE.md`](./FOR_DARE.md). Color palette contract: `#6C63FF` (primary), `#A78BFA` (secondary), `#818CF8` (tertiary) — shared between `signature.svg` and all Shields.io badges.
 
 </details>
 
@@ -405,12 +437,6 @@ Full design language, metrics sync map, and update playbooks in [`FOR_DARE.md`](
 
 <div align="center">
 
-*"Same eye that framed a music video now frames a system architecture. Same urgency — infinite scale."*
-
-[![See Everything I've Built](https://img.shields.io/badge/See_Everything_I've_Built-jamesdare.com-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jamesdare.com)
-[![Let's Build Something](https://img.shields.io/badge/Let's_Build_Something-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/james-olusoga-00179940/)
-[![Watch the Agent Work](https://img.shields.io/badge/Watch_the_Agent_Work-passion.jamesdare.com-FF6B6B?style=for-the-badge&logo=robot&logoColor=white)](https://passion.jamesdare.com)
-
-<sub>Built with obsession in Toronto · Profile auto-maintained by <a href="https://passion.jamesdare.com">Passion Agent</a></sub>
+<sub>Toronto · <a href="https://jamesdare.com">jamesdare.com</a></sub>
 
 </div>
