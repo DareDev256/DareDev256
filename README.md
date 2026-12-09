@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://jamesdare.com"><img src="./signature.svg" alt="James Dare, AI Solutions Engineer, Toronto" width="600" /></a>
+<a href="https://jamesdare.com"><img src="./signature.svg" alt="James Dare, AI Solutions Engineer, Toronto. A pixel knight called PiKnight patrols under the name and works on the page." width="600" /></a>
 
 ## I directed 101 music videos. Now I direct agents.
 
@@ -43,6 +43,8 @@ The other half of a client recut. Frame.io comment exports or a plain notes file
 ```bash
 uvx cutreview notes cut.fcpxmld notes.txt
 ```
+
+<img src="./piknight-divider.svg" alt="PiKnight carries a tool tile to its place" width="100%" />
 
 ### More tools
 
