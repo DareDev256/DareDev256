@@ -7,7 +7,7 @@ Versioning follows [Semantic Versioning](https://semver.org/): major = full rede
 
 ## [Unreleased]
 
-## [2.2.0] - 2026-12-09 (local branch piknight-header, not pushed)
+## [2.2.0] - 2026-12-09
 
 - Header is taller and alive: PiKnight, a pixel knight drawn from the PiKnight art (horns, glowing eyes, pi on the chest), patrols under the name, blinks, stops at each end to work on the page and says so in a small speech bubble. Works on light and dark grounds; reduced motion shows him standing still.
 - New divider above More tools: PiKnight carries a tool tile across and sets it down in its place.
