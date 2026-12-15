@@ -12,9 +12,7 @@
 
 ## Structure (do not change)
 
-Visible sections in order (v2.1.0): Hero (signature, hook line, studio shot; its caption names portfolio-os as the source) → Tools (fcp-mcp-server, frameio-to-final-cut-pro / Cut Review, More tools: a 3-up shot row + one bullet each for the prompt generator, clickfix-protection-macos, jackpoint) → Client work (COLD OPEN six-site grid) → Currently → Hackathons (list + One Lesson GIF; no face footage of James) → Open To → Footer
-
-Collapsed sections: Passionate Learning, The six artists behind COLD OPEN (and the blind A/B note), Other projects, Seven bugs with receipts, What I would build differently
+v3 (2026-12-14, James: "very minimal"): system.svg banner → four tool lines → PiKnight divider → collapsed Hackathons and Currently → footer. Add nothing without his ask.
 
 Why Tools leads (v2.1.0, 2026-11-15): the GitHub traffic API showed visitors land on the tools (fcp-mcp-server 929 uniques in 14 days, Cut Review 23 and 205 PyPI downloads in week one, prompt generator 13).
 
