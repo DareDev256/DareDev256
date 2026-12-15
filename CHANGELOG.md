@@ -5,6 +5,10 @@ All notable changes to the DareDev256 GitHub profile README are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning follows [Semantic Versioning](https://semver.org/): major = full redesign, minor = new sections, patch = fixes/updates.
 
+## 2026-12-14
+
+- Tools are now fcp-mcp-server and Visualogical (repo renamed from rex-media-timeline). Removed Cut Review, More tools and Client work from the profile.
+
 ## [Unreleased]
 
 ## [2.2.0] - 2026-12-09

@@ -32,49 +32,17 @@ claude mcp add fcpxml -e FCP_PROJECTS_DIR=~/Movies -- uvx fcp-mcp-server
 
 Two developers outside the project sent three fixes. I merged all three: [@mikegrant25](https://github.com/mikegrant25) [#6](https://github.com/DareDev256/fcp-mcp-server/pull/6) closed a sandbox escape in `apply_template` · [@jardelapp](https://github.com/jardelapp) [#7](https://github.com/DareDev256/fcp-mcp-server/pull/7) probed audio duration instead of stamping the timeline span · [@jardelapp](https://github.com/jardelapp) [#8](https://github.com/DareDev256/fcp-mcp-server/pull/8) stopped silence detection decoding a 2.5 GB camera file whole.
 
-### [frameio-to-final-cut-pro](https://github.com/DareDev256/frameio-to-final-cut-pro) (Cut Review) · client notes land in Final Cut as to-do markers
+### [Visualogical](https://github.com/DareDev256/visualogical) · everything you made, by day
 
-[![Downloads](https://img.shields.io/pypi/dm/cutreview?style=flat-square&color=6C63FF&label=downloads%2Fmonth)](https://pypistats.org/packages/cutreview) [![PyPI](https://img.shields.io/pypi/v/cutreview?style=flat-square&color=818CF8&label=pypi)](https://pypi.org/project/cutreview/)
+[![Stars](https://img.shields.io/github/stars/DareDev256/visualogical?style=flat-square&color=A78BFA&label=stars)](https://github.com/DareDev256/visualogical)
 
-<a href="https://daredev256.github.io/frameio-to-final-cut-pro/"><img src="https://raw.githubusercontent.com/DareDev256/frameio-to-final-cut-pro/v0.1.1/docs/screenshots/2026-11-12_status-1440-dark-fold.png" alt="The Cut Review status page: six notes, three done, four touched, and the two lists where the editor's tick and the cut disagree" width="100%" /></a>
+<a href="https://github.com/DareDev256/visualogical"><img src="./assets/tools/visualogical.jpg" alt="Visualogical: the Wall view, one column of pictures per day, with a strip along the bottom to scrub through the days" width="100%" /></a>
 
-The other half of a client recut. Frame.io comment exports or a plain notes file go into Final Cut as to-do markers on the clips they are about. After the recut, two exports are compared and one page shows which notes the cut touched, and where the editor's tick and the cut disagree. It says "touched", never "addressed". Free CLI and MCP server, no account, no upload. [PyPI](https://pypi.org/project/cutreview/) · [Site](https://daredev256.github.io/frameio-to-final-cut-pro/)
+Everything you made, by day. A Mac window that turns the pictures, clips and commits in your project folders into a timeline you can fly through, in Rex or any terminal. Local only, MIT.
 
-```bash
-uvx cutreview notes cut.fcpxmld notes.txt
-```
-
-<img src="./piknight-divider.svg" alt="PiKnight carries a tool tile to its place" width="100%" />
-
-### More tools
-
-<a href="https://prompts.tdotssolutionsz.com"><img src="./assets/tools/prompt-generator.jpg" alt="prompts.tdotssolutionsz.com: Make the shot, skip the blank box, over a field of example images" width="32%" /></a>
-<a href="https://github.com/DareDev256/clickfix-protection-macos"><img src="./assets/tools/clickfix.jpg" alt="ShellGuard stopping a curl piped into bash and asking for a typed phrase before anything runs" width="32%" /></a>
-<a href="https://github.com/DareDev256/rex-media-timeline"><img src="./assets/tools/visualogical.jpg" alt="Visualogical: the Wall view, one column of pictures per day, with a strip along the bottom to scrub through the days" width="32%" /></a>
-
-- **[Ultimate Image & Video Prompt Generator](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator)** · a prompt workbench for nine image and video engines, from Nano Banana Pro and Veo to the open-source models. Every suggestion is credited to the creator it came from. [![Stars](https://img.shields.io/github/stars/DareDev256/Ultimate-Image-Video-Prompt-Generator?style=flat-square&color=A78BFA&label=stars)](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator) · [Live →](https://prompts.tdotssolutionsz.com)
-- **[clickfix-protection-macos](https://github.com/DareDev256/clickfix-protection-macos)** · seven defensive tools against paste-this-command attacks on a Mac, written after a real ClickFix attack came at me. ShellGuard stops a `curl | bash` and explains it before anything runs. [![Stars](https://img.shields.io/github/stars/DareDev256/clickfix-protection-macos?style=flat-square&color=A78BFA&label=stars)](https://github.com/DareDev256/clickfix-protection-macos)
-- **[Visualogical](https://github.com/DareDev256/rex-media-timeline)** · everything you made, by day. A Mac window that turns the pictures, clips and commits in your project folders into a timeline you can fly through, in Rex or any terminal. Local only, MIT. [![Stars](https://img.shields.io/github/stars/DareDev256/rex-media-timeline?style=flat-square&color=A78BFA&label=stars)](https://github.com/DareDev256/rex-media-timeline)
-
-<sub>Tool screenshots shot 2026-11-15.</sub>
+<sub>Screenshot shot 2026-11-15.</sub>
 
 ---
-
-## Client work
-
-### [musician-website-builder](https://github.com/DareDev256/musician-website-builder) (COLD OPEN) · six artists, six worlds, six live domains
-
-<a href="https://officialkmoney.com"><img src="./assets/sites/kmoney.jpg" alt="officialkmoney.com, The Vault" width="32%" /></a>
-<a href="https://100bandplan.com"><img src="./assets/sites/100bandplan.jpg" alt="100bandplan.com, Mission File" width="32%" /></a>
-<a href="https://savv4x.com"><img src="./assets/sites/savv4x.jpg" alt="savv4x.com, Problem Child" width="32%" /></a>
-
-<a href="https://whyg35.com"><img src="./assets/sites/whyg35.jpg" alt="whyg35.com, The Case" width="32%" /></a>
-<a href="https://officialstreetbud.com"><img src="./assets/sites/streetbud.jpg" alt="officialstreetbud.com, The Streetlight" width="32%" /></a>
-<a href="https://shortiieraw.com"><img src="./assets/sites/shortiie.jpg" alt="shortiieraw.com, Carry-On, generated by the engine" width="32%" /></a>
-
-<sub><b>The Vault</b> K Money · <b>Mission File</b> 100Bandplan · <b>Problem Child</b> SAVV4X · <b>The Case</b> WHYG35 · <b>The Streetlight</b> Street Bud · <b>Carry-On</b> Shortiie Raw, the one the engine generated. <i>Shot 2026-11-15.</i></sub>
-
-Five built by hand. The sixth, Shortiie Raw, was generated by the engine. Every build starts by naming the world the artist lives in, and type, colour, motion and section names all derive from that one decision; the build is refused if it drifts. Every number is a `Fact` that will not construct without a `sourceUrl` and a `verifiedAt`, so an unsourced claim renders as a redaction bar instead of a number.
 
 ## Currently
 
