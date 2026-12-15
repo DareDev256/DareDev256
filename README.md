@@ -9,7 +9,7 @@
 **[frameio-to-final-cut-pro](https://github.com/DareDev256/frameio-to-final-cut-pro)** · client notes become Final Cut markers.<br>
 **[Image & Video Prompt Generator](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator)** · nine engines, one workbench.
 
-<img src="./piknight-divider.svg" alt="PiKnight carries a tool tile to its place" width="100%" />
+<img src="./piknight.svg" alt="PiKnight raises a violet flame, shadow soldiers behind" width="100%" />
 
 <details>
 <summary>Hackathons</summary>
