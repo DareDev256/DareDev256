@@ -5,11 +5,9 @@
 </div>
 
 **[fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server)** · Claude edits real Final Cut Pro timelines.<br>
-**[Visualogical](https://github.com/DareDev256/visualogical)** · everything you made, by day.<br>
+**[Visualogical](https://github.com/DareDev256/visualogical)** · a visual timeline of your recent renders, photos, clips and commits.<br>
 **[frameio-to-final-cut-pro](https://github.com/DareDev256/frameio-to-final-cut-pro)** · client notes become Final Cut markers.<br>
 **[Image & Video Prompt Generator](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator)** · nine engines, one workbench.
-
-<img src="./piknight-divider.svg" alt="PiKnight carries a tool tile to its place" width="100%" />
 
 <details>
 <summary>Hackathons</summary>
