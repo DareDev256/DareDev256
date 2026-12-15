@@ -25,9 +25,9 @@
 <!-- DAILY_STATUS_START -->
 | Latest release | Latest commit | fcp-mcp-server CI |
 | --- | --- | --- |
-| [fcp-mcp-server `v0.41.0`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.41.0)<br><sub>2026-12-10</sub> | [portfolio-os `804a8a4`](https://github.com/DareDev256/portfolio-os/commit/804a8a414251c5113683e1dc8d8f0bd6d5c870e6) chore(fandom-flow): daily regenerate (2026-12-13 22:00 UTC)<br><sub>2026-12-13</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/49163554360)<br><sub>2026-12-13</sub> |
+| [fcp-mcp-server `v0.41.1`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.41.1)<br><sub>2026-12-14</sub> | [portfolio-os `2215cb6`](https://github.com/DareDev256/portfolio-os/commit/2215cb6f780c03d79fb1e248e4beafc034a7af35) feat: he walks out of the shadows, hood up (v4.89.0)<br><sub>2026-12-15</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/49433919693)<br><sub>2026-12-15</sub> |
 
-<sub>Generated 2026-12-14 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
+<sub>Generated 2026-12-15 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
 <!-- DAILY_STATUS_END -->
 
 </details>
