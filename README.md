@@ -25,9 +25,9 @@
 <!-- DAILY_STATUS_START -->
 | Latest release | Latest commit | fcp-mcp-server CI |
 | --- | --- | --- |
-| [fcp-mcp-server `v0.41.1`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.41.1)<br><sub>2026-12-14</sub> | [portfolio-os `9aa0387`](https://github.com/DareDev256/portfolio-os/commit/9aa0387a362d85b41f0947a393e72ce9391c3bf5) docs: screenshots of the Arcade and Rogue's greeting<br><sub>2026-12-16</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/50054535948)<br><sub>2026-12-17</sub> |
+| [fcp-mcp-server `v0.41.1`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.41.1)<br><sub>2026-12-14</sub> | [portfolio-os `2c756f5`](https://github.com/DareDev256/portfolio-os/commit/2c756f57cb1854743384f35f82ccfe8d7c1f1ae1) chore(data): publish live figures (2026-12-18 14:43 UTC)<br><sub>2026-12-18</sub> | [github_actions in /. - Update #1801281061: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/50318370926)<br><sub>2026-12-18</sub> |
 
-<sub>Generated 2026-12-17 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
+<sub>Generated 2026-12-18 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
 <!-- DAILY_STATUS_END -->
 
 </details>
