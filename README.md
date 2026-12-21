@@ -25,9 +25,9 @@
 <!-- DAILY_STATUS_START -->
 | Latest release | Latest commit | fcp-mcp-server CI |
 | --- | --- | --- |
-| [fcp-mcp-server `v0.42.0`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.42.0)<br><sub>2026-12-20</sub> | [portfolio-os `9d5bee6`](https://github.com/DareDev256/portfolio-os/commit/9d5bee6b8769845fbe1052a4ddcd4cf4911b454d) chore(data): publish live figures (2026-12-20 14:42 UTC)<br><sub>2026-12-20</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/50621077168)<br><sub>2026-12-20</sub> |
+| [fcp-mcp-server `v0.42.0`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.42.0)<br><sub>2026-12-20</sub> | [portfolio-os `7dedd10`](https://github.com/DareDev256/portfolio-os/commit/7dedd10f2d8f896bd513ee063e1f44bb8d548f8a) chore(fandom-flow): daily regenerate (2026-12-21 18:00 UTC)<br><sub>2026-12-21</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/50823746183)<br><sub>2026-12-21</sub> |
 
-<sub>Generated 2026-12-20 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
+<sub>Generated 2026-12-21 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
 <!-- DAILY_STATUS_END -->
 
 </details>
