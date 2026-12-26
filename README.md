@@ -25,9 +25,9 @@
 <!-- DAILY_STATUS_START -->
 | Latest release | Latest commit | fcp-mcp-server CI |
 | --- | --- | --- |
-| [fcp-mcp-server `v0.51.0`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.51.0)<br><sub>2026-12-24</sub> | [portfolio-os `a09b271`](https://github.com/DareDev256/portfolio-os/commit/a09b27179caf48773cba59867ecc8a62dabc1f19) chore(data): publish live figures (2026-12-25 14:42 UTC)<br><sub>2026-12-25</sub> | [github_actions in /. - Update #1823723601: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/51801530907)<br><sub>2026-12-25</sub> |
+| [fcp-mcp-server `v0.51.0`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.51.0)<br><sub>2026-12-24</sub> | [portfolio-os `06d20b4`](https://github.com/DareDev256/portfolio-os/commit/06d20b4821882e9b9e95ae20d3f65a4098857123) feat: the ninja trains, and has a second outfit (v4.120.0)<br><sub>2026-12-26</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/51948895309)<br><sub>2026-12-26</sub> |
 
-<sub>Generated 2026-12-25 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
+<sub>Generated 2026-12-26 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
 <!-- DAILY_STATUS_END -->
 
 </details>
