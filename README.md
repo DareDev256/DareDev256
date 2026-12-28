@@ -25,9 +25,9 @@
 <!-- DAILY_STATUS_START -->
 | Latest release | Latest commit | fcp-mcp-server CI |
 | --- | --- | --- |
-| [fcp-mcp-server `v0.53.0`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.53.0)<br><sub>2026-12-27</sub> | [portfolio-os `be855a9`](https://github.com/DareDev256/portfolio-os/commit/be855a9f661458dcc1fc57d1ce482361202bde96) feat(work): Christmas Glow shows views, plays and shares (4.128.1)<br><sub>2026-12-27</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/52111169357)<br><sub>2026-12-27</sub> |
+| [fcp-mcp-server `v0.53.0`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.53.0)<br><sub>2026-12-27</sub> | [portfolio-os `2dc2b2e`](https://github.com/DareDev256/portfolio-os/commit/2dc2b2e558a7b04b9c2b9a54efe1549ac3edc1a4) chore: 4.141.1<br><sub>2026-12-28</sub> | [Tests: failing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/52330455055)<br><sub>2026-12-28</sub> |
 
-<sub>Generated 2026-12-27 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
+<sub>Generated 2026-12-28 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
 <!-- DAILY_STATUS_END -->
 
 </details>
