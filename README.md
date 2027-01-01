@@ -5,9 +5,9 @@
 </div>
 
 **[fcp-mcp-server](https://github.com/DareDev256/fcp-mcp-server)** · Claude edits real Final Cut Pro timelines.<br>
-**[Visualogical](https://github.com/DareDev256/visualogical)** · a visual timeline of your recent renders, photos, clips and commits.<br>
-**[frameio-to-final-cut-pro](https://github.com/DareDev256/frameio-to-final-cut-pro)** · client notes become Final Cut markers.<br>
-**[Image & Video Prompt Generator](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator)** · nine engines, one workbench.
+**[tcpro, a terminal video editor](https://github.com/DareDev256/terminal-video-editor)** · watch an agent cut your video, stop it, leave a note on the frame.<br>
+**[Image & Video Prompt Generator](https://github.com/DareDev256/Ultimate-Image-Video-Prompt-Generator)** · nine engines, one workbench.<br>
+**[Visualogical](https://github.com/DareDev256/visualogical)** · a visual timeline of your recent renders, photos, clips and commits.
 
 <details>
 <summary>Hackathons</summary>
