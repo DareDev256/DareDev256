@@ -5,6 +5,10 @@ All notable changes to the DareDev256 GitHub profile README are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versioning follows [Semantic Versioning](https://semver.org/): major = full redesign, minor = new sections, patch = fixes/updates.
 
+## 2027-01-01 · Take Me To Your Appointment
+
+- Second Opinion has a new name and address in the Hackathons list: takemetoyourappointment.com.
+
 ## 2026-12-31 · tcpro is public
 
 - Tool lines now match the pins, in James's order: fcp-mcp-server, tcpro (terminal-video-editor, public today), Image & Video Prompt Generator, Visualogical. frameio-to-final-cut-pro left the four lines (his call); the repo stays public.

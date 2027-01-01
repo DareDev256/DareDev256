@@ -15,7 +15,7 @@
 - **[One Lesson](https://github.com/DareDev256/one-lesson)** · *Teach one robot. Every robot learns. Undo it in one click.* Governed skill memory for robot fleets on MongoDB Atlas, taught and asked by voice. **[Finalist](https://cerebralvalley.ai/e/mongodb-toronto-hackathon/hackathon/gallery), top 6 of 98.** MongoDB Agents in Context, Toronto, Nov 2026 · solo · [Live →](https://onelesson.jamesdare.com)
 - **[Real One](https://github.com/DareDev256/real-one)** · *Phone performance in, music video out. The artist is never generated.* SAM 3.1 cuts the artist out, Muse Image builds the worlds, Muse Wonder directs. Meta Global AI Dev Hackathon, Oct 2026 · [Watch →](https://real-one-watch.vercel.app)
 - **[chain-recall](https://github.com/DareDev256/chain-recall)** · an arrival brief for luxury hotel front desks, reading the guest history a chain already pays Oracle OPERA to keep. Rosewood Hospitality 2030, May 2026 · 8 hours · with [Joshua Dare](https://github.com/Waleee7) · [Live →](https://chain-recall.vercel.app)
-- **second-opinion** · an evidence-grounded appointment brief for adenomyosis patients, every claim with its citation. Built with Opus 4.7, Apr 2026 · repo private, demo open · [Live →](https://second-opinion-eta.vercel.app)
+- **Take Me To Your Appointment** · a free, cited brief on adenomyosis to hand to your doctor. Entered as Second Opinion, built with Opus 4.7, Apr 2026 · repo private, site open · [Live →](https://takemetoyourappointment.com)
 
 </details>
 
