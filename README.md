@@ -25,9 +25,9 @@
 <!-- DAILY_STATUS_START -->
 | Latest release | Latest commit | fcp-mcp-server CI |
 | --- | --- | --- |
-| [fcp-mcp-server `v0.53.1`](https://github.com/DareDev256/fcp-mcp-server/releases/tag/v0.53.1)<br><sub>2026-12-28</sub> | [ugly-commit-sweater `fab151e`](https://github.com/DareDev256/ugly-commit-sweater/commit/fab151e12b1a73e15fb34329c16f7d9c88eb95f6) Look after its own repos, leave a note after each round (0.2.0)<br><sub>2026-12-31</sub> | [Tests: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/52978076006)<br><sub>2026-12-31</sub> |
+| [terminal-video-editor `v0.14.1`](https://github.com/DareDev256/terminal-video-editor/releases/tag/v0.14.1)<br><sub>2027-01-01</sub> | [portfolio-os `0aec38c`](https://github.com/DareDev256/portfolio-os/commit/0aec38cc1477188a0fb2cddb94f76e43a488363b) 6.3.2: his shadows have only dark in their hoods, and no copy of him …<br><sub>2027-01-01</sub> | [pip in /. - Update #1846302485: passing](https://github.com/DareDev256/fcp-mcp-server/actions/runs/53156220441)<br><sub>2027-01-01</sub> |
 
-<sub>Generated 2026-12-31 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
+<sub>Generated 2027-01-01 from the GitHub API by [build_readme.py](https://github.com/DareDev256/DareDev256/blob/main/.github/scripts/build_readme.py).</sub>
 <!-- DAILY_STATUS_END -->
 
 </details>
